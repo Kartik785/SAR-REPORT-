@@ -82,3 +82,6 @@ set SAR_API_BASE_URL=http://your-host:8000
 - The analysis and SAR generation flow runs through LangGraph.
 - Retrieval uses SQLite for structured data and ChromaDB for PDF context.
 - If no OpenAI key is configured, the analysis and SAR agents fall back to deterministic heuristics.
+
+Open:
+- https://kartik785-sar-report--streamlit-appapp-yg0xai.streamlit.app/ 
